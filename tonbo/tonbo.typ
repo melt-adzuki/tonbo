@@ -401,7 +401,7 @@
     if content-size == "A5" {
       stock-width = 148mm
       stock-height = 210mm
-    } else if scontent-size == "B5" {
+    } else if content-size == "B5" {
       stock-width = 182mm
       stock-height = 257mm
     } else if content-size == "A4" {
