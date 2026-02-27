@@ -392,6 +392,9 @@
     } else if stock-size == "B5" {
       stock-width = 182mm
       stock-height = 257mm
+    } else if stock-size == "B4" {
+      stock-width = 257mm
+      stock-height = 364mm
     } else if stock-size == "A4" {
       stock-width = 210mm
       stock-height = 297mm
@@ -404,6 +407,9 @@
     } else if content-size == "B5" {
       stock-width = 182mm
       stock-height = 257mm
+    } else if content-size == "B4" {
+      stock-width = 257mm
+      stock-height = 364mm
     } else if content-size == "A4" {
       stock-width = 210mm
       stock-height = 297mm
@@ -416,6 +422,12 @@
   } else if content-size == "B5" {
     content-width = 182mm
     content-height = 257mm
+  } else if content-size == "B4" {
+    content-width = 257mm
+    content-height = 364mm
+  } else if content-size == "A4" {
+    content-width = 210mm
+    content-height = 297mm
   }
 
   // markly-context の辞書に値を設定する
